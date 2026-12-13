@@ -4,7 +4,7 @@
 
 ### License
 
-Code by Nanko Geshkov. Copyright 2016 Nanko Geshkov [http://sixeightone.eu](http://sixeightone.eu)
+[MIT](LICENSE). Copyright © 2016 Nanko Geshkov
 
 ### Any questions, comments or additions?
 
